@@ -1,0 +1,25 @@
+# Site settings
+title: cjd's records and theorem
+author: chngjd
+email: zcjdhy@gmail.com
+description: >-
+  A personal blog by chngjd — a place to keep records of what I learn,
+  build, and read, alongside the small theorems and ideas worth
+  writing down.
+baseurl: ""
+url: "https://chngjd.github.io"
+github_username: chngjd
+
+# Build settings
+markdown: kramdown
+theme: minima
+plugins:
+  - jekyll-feed
+
+# Exclude from processing.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .sass-cache
+  - .bundle
